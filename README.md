@@ -34,7 +34,7 @@ MeetMate/
 docs/                           Architecture, setup, roadmap
 ```
 
-See [.github/copilot-instructions.md](.github/copilot-instructions.md) for the architecture brief Copilot uses on this repo.
+See [.github/copilot-instructions.md](.github/copilot-instructions.md) for the architecture brief.
 
 ## Build & Run
 
