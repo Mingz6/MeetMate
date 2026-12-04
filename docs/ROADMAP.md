@@ -34,7 +34,7 @@ By default the meeting is saved (audio + transcript + polish + cheatsheet). User
 Cloud is the new default. When the network is gone, MeetMate keeps capturing audio + raw transcript and skips polish. Polish replays from the saved transcript when back online.
 
 - [x] `LLMProvider` protocol — `AzureOpenAIProvider` (primary) + optional `LocalMLXProvider` (kept as opt-in nice-to-have for offline-by-choice users)
-- [x] Primary cloud provider: **Azure OpenAI** (same Azure resource as AI Speech). Protocol stays open for Anthropic/Gemini later if needed.
+- [x] Primary cloud provider: **Azure OpenAI** (same Azure resource as AI Speech). Protocol stays open for other providers later if needed.
 - [x] Settings: Azure endpoint + deployment name + API key entry, store in **Keychain** (NOT UserDefaults). API key auth for now — Entra ID / `az login` adds too much friction for a desktop app.
 - [x] **Region note**: deploy Azure OpenAI and AI Speech in the same region. Don't hard-pin — region choice depends on which has the latest model deployments (e.g. some regions get GPT-5 before others). Document the active region in Settings UI.
 - [x] Per-task provider routing: polish vs cheatsheet vs reply vs re-polish can use different model tiers
